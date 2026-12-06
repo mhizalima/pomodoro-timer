@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p id="mode">Focus</p>
+    <h1 id="time">25:00</h1>
+    <p id="session">Session 1</p>
+
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="pause">Pause</button>
+      <button id="reset">Reset</button>
+    </div>
+
+    <!-- Stretch: custom durations -->
+    <div class="settings">
+      <label>Work (min) <input type="number" id="workInput" value="25" min="1"></label>
+      <label>Break (min) <input type="number" id="breakInput" value="5" min="1"></label>
+      <label>Long break (min) <input type="number" id="longInput" value="15" min="1"></label>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+body {
+  font-family: system-ui, sans-serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #1f2430;
+  color: #fff;
+  transition: background 0.3s;
+}
+body.break { background: #1f4d3a; }   /* visual cue for break mode */
+
+.card { text-align: center; }
+#time { font-size: 5rem; margin: 0.25em 0; font-variant-numeric: tabular-nums; }
+.buttons button { font-size: 1rem; padding: 0.6em 1.2em; margin: 0 0.25em; cursor: pointer; }
+.settings { margin-top: 2rem; display: flex; gap: 1rem; font-size: 0.85rem; }
+.settings input { width: 3.5em; }
