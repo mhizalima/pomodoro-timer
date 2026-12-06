@@ -2,7 +2,7 @@
 
 A focus timer with 25-minute work sessions and 5-minute breaks, built with plain HTML, CSS, and JavaScript.
 
-**Live demo:** https://your-username.github.io/pomodoro-timer/
+**Live demo:** https://mhizalima.github.io/pomodoro-timer/
 
 ## Features
 - Start, pause, and reset
